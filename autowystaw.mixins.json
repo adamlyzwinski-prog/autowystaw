@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "pl.autowystaw.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": ["InGameHudMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
